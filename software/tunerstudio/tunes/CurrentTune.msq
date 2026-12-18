@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <msq xmlns="http://www.msefi.com/:msq">
-<bibliography author="TunerStudio MS Lite! 3.3.01 - EFI Analytics, Inc." tuneComment="" writeDate="Sat Mar 28 12:52:41 PDT 2026"/>
+<bibliography author="TunerStudio MS Lite! 3.3.01 - EFI Analytics, Inc." tuneComment="" writeDate="Fri Dec 18 13:22:00 PST 2026"/>
 <versionInfo fileFormat="5.0" firmwareInfo="Speeduino+2025.01.6" nPages="15" signature="speeduino 202501"/>
 <page>
 <pcVariable name="tsCanId">"CAN ID 0"</pcVariable>
@@ -467,7 +467,7 @@
 <constant digits="0" name="maeMinChange" units="kPa">0.0</constant>
 <constant name="displayB1">"RPM"</constant>
 <constant name="displayB2">"RPM"</constant>
-<constant digits="1" name="reqFuel" units="ms">0.5</constant>
+<constant digits="1" name="reqFuel" units="ms">12.0</constant>
 <constant digits="0" name="divider">1.0</constant>
 <constant name="alternate">"Simultaneous"</constant>
 <constant name="crkngAddCLTAdv">"No"</constant>
@@ -475,14 +475,14 @@
 <constant name="hardCutType">"Full"</constant>
 <constant name="ignAlgorithm">"MAP"</constant>
 <constant name="indInjAng">"Disabled"</constant>
-<constant digits="1" name="injOpen" units="ms">1.0</constant>
+<constant digits="1" name="injOpen" units="ms">0.8</constant>
 <constant cols="1" digits="0" name="injAng" rows="4" units="deg">
          360.0 
          360.0 
          360.0 
          360.0 
       </constant>
-<constant name="mapSample">"Instantaneous"</constant>
+<constant name="mapSample">"Cycle Minimum"</constant>
 <constant name="twoStroke">"Four-stroke"</constant>
 <constant name="injType">"Throttle Body"</constant>
 <constant name="nCylinders">"2"</constant>
@@ -716,7 +716,7 @@
 <page number="3" size="128">
 <constant digits="0" name="TrigAng" units="Deg">337.0</constant>
 <constant digits="0" name="FixAng" units="Deg">0.0</constant>
-<constant digits="0" name="CrankAng" units="Deg">20.0</constant>
+<constant digits="0" name="CrankAng" units="Deg">5.0</constant>
 <constant digits="0" name="TrigAngMul">0.0</constant>
 <constant name="TrigEdge">"RISING"</constant>
 <constant name="TrigSpeed">"Crank Speed"</constant>
@@ -741,7 +741,7 @@
 <constant digits="1" name="dwellrun" units="ms">2.5</constant>
 <constant digits="0" name="numTeeth" units="teeth">1.0</constant>
 <constant digits="0" name="missingTeeth" units="teeth">1.0</constant>
-<constant digits="0" name="crankRPM" units="rpm">1000.0</constant>
+<constant digits="0" name="crankRPM" units="rpm">500.0</constant>
 <constant digits="1" name="tpsflood" units="%">90.0</constant>
 <constant digits="0" name="SoftRevLim" units="rpm">6800.0</constant>
 <constant digits="0" name="SoftLimRetard" units="deg">5.0</constant>
@@ -2107,7 +2107,7 @@
 <constant name="outputPin6">"Disabled"</constant>
 <constant name="outputPin7">"Disabled"</constant>
 <constant cols="1" digits="1" name="outputDelay" rows="8" units="S">
-         0.6 
+         0.0 
          6.0 
          0.0 
          0.0 
@@ -2183,7 +2183,7 @@
          0.0 
       </constant>
 <constant cols="1" digits="0" name="secondTarget" rows="8">
-         1000.0 
+         700.0 
          0.0 
          0.0 
          0.0 
@@ -2259,7 +2259,7 @@
 <constant digits="2" name="onboard_log_tr4_thr_off" units="V">0.0</constant>
 <constant name="unused13_125_2">";"</constant>
 <constant digits="0" name="hwTestIgnDuration" units="ms">10.0</constant>
-<constant digits="0" name="hwTestInjDuration" units="ms">1.0</constant>
+<constant digits="0" name="hwTestInjDuration" units="ms">20.0</constant>
 </page>
 <page number="13" size="288">
 <constant cols="16" digits="0" name="advTable2" rows="16" units="deg">

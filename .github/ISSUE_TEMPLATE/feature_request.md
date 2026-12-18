@@ -1,20 +1,23 @@
 ---
-name: Feature request
-about: Suggest an idea for this project
-title: ''
-labels: ''
-assignees: ''
-
+name: Engineering change proposal
+about: Propose a change to electrical design, ECU configuration, packaging or documentation
+title: ""
+labels: ""
+assignees: ""
 ---
 
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+## Proposed change
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+What should change and why?
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
+## Affected subsystem
 
-**Additional context**
-Add any other context or screenshots about the feature request here.
+Link the existing design, part, tune or record.
+
+## Constraints and alternatives
+
+Record dependencies, compatibility requirements and alternatives considered.
+
+## Verification
+
+What evidence would demonstrate that the change meets the objective? Identify hardware review, test records and unresolved risks.
